@@ -6,7 +6,8 @@
 
 <hr/>
 
-<img width="1920" height="250" alt="imagen" src="https://github.com/user-attachments/assets/921824b3-b9db-449f-bb95-6516818429fb" />
+<img width="1000" height="400" alt="image" src="https://github.com/user-attachments/assets/102dad99-5852-4f01-be0d-258380335ac3" />
+
 
 <br/>
 
